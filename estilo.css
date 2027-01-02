@@ -25,6 +25,8 @@ a{color:inherit}
 .capa .fala p{font-size:clamp(18px,1.6vw,23px);font-weight:700;line-height:1.35;margin:16px 0 22px;max-width:19em}
 .capa[data-tema=natal] .fala p{color:var(--madeira);-webkit-text-stroke-color:#fff}
 .botao{display:inline-block;padding:13px 26px 15px;border-radius:14px;background:var(--sol);color:var(--tinta);font:400 26px/1.1 Boogaloo,cursive;text-decoration:none;box-shadow:0 6px 0 #a86f00}
+.botao.zap{background:#3ddc74;box-shadow:0 6px 0 #14803a;white-space:nowrap}.botao.zap:hover{background:#6bea96}.botao.zap:active{box-shadow:0 1px 0 #14803a}
+.aviso{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:20px 48px;padding:36px var(--margem);background:var(--madeira);color:#fff}.aviso h2{margin:0 0 6px}.aviso p{margin:0;font-size:19px;max-width:32em}
 .botao:hover{background:#ffe070}.botao:active{transform:translateY(5px);box-shadow:0 1px 0 #a86f00}
 .epocas{position:absolute;left:var(--margem);right:var(--margem);bottom:26px;display:flex;flex-wrap:wrap;gap:8px}
 .epocas button{min-height:46px;padding:8px 18px;border:3px solid var(--madeira);border-radius:999px;background:#fff;color:var(--tinta);font:700 17px/1 Baloo,sans-serif;cursor:pointer}
@@ -63,7 +65,7 @@ footer{padding:28px var(--margem) 36px;background:var(--madeira);color:#fff}foot
 
 @media(max-width:1000px){.mural ul{grid-template-columns:1fr 1fr}.bilhete:nth-child(1){grid-column:1/-1;grid-row:auto}.mata{grid-template-columns:1fr}}
 @media(max-width:760px){
-.topo{padding:8px 14px}.marca{font-size:21px;gap:8px}.marca img{width:36px;height:36px}.topo nav{gap:0}.topo nav a{padding:10px 7px;font-size:16px}
+.aviso{justify-content:flex-start}.topo{padding:8px 14px}.marca{font-size:21px;gap:8px}.marca img{width:36px;height:36px}.topo nav{gap:0}.topo nav a{padding:10px 7px;font-size:16px}
 .capa picture img{height:auto;min-height:0;margin-top:250px;aspect-ratio:62/64;object-position:50% 42%}
 .fala{top:26px;right:var(--margem)}.capa h1{font-size:clamp(42px,13vw,58px)}.capa .fala p{margin:12px 0 18px}
 .epocas{flex-wrap:nowrap;overflow-x:auto;left:0;right:0;bottom:16px;padding:4px var(--margem) 8px;scrollbar-width:none}.epocas button{flex:none}
